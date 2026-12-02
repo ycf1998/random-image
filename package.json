@@ -2,19 +2,15 @@
   "name": "random-image",
   "version": "1.0.0",
   "description": "Provide random image.",
-  "main": "index.js",
+  "main": "src/random-image-app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node src/random-image-app.js",
+    "test": "node --test"
   },
   "keywords": [
     "random",
     "image"
   ],
   "author": "money",
-  "license": "ISC",
-  "dependencies": {
-    "art-template": "^4.13.2",
-    "puppeteer": "^10.4.0",
-    "shufflefy": "^1.0.4"
-  }
+  "license": "ISC"
 }
